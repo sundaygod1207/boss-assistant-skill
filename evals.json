@@ -1,0 +1,35 @@
+{
+  "skill_name": "boss-assistant",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "帮我用Boss直聘助手自动聊求职者",
+      "expected_output": "应该提供安装和使用指导，包含PowerShell安装命令、AI配置步骤",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "我是个HR，想用AI筛选Boss直聘上的简历，怎么弄？",
+      "expected_output": "应该介绍5维度评分体系、安装方法、AI配置流程",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Boss直聘自动化助手怎么安装？",
+      "expected_output": "应该提供完整安装命令，包括PowerShell一键安装和手动安装",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "帮我写个Python脚本抓取网页数据",
+      "expected_output": "不应触发此技能（不相关任务）",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "我的Boss助手安装好了，但是AI返回错误怎么办？",
+      "expected_output": "应该提供故障排除步骤，如检查API Key、余额、网络",
+      "files": []
+    }
+  ]
+}
