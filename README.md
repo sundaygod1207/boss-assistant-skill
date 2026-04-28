@@ -151,4 +151,4 @@ https://github.com/sundaygod1207/BOSSAssistant
 
 ## License
 
-MIT License - 可以商用，可以二次开发
+MIT License - 不可以商用，可以二次开发
