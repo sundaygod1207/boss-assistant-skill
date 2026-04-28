@@ -1,57 +1,107 @@
 # BOSS Assistant Skill
 
-Claude Code 技能文件，用于 BOSS直聘 HR 自动化助手。
+> ⚡ 让你的 Boss直聘 招聘效率提升 10 倍的 AI 助手
 
-## 快速安装
+---
 
-### 方法一：Clone 方式
+## 💡 解决了什么痛点？
+
+**没有这个技能之前：**
+- ❌ 每天手动回复几十个求职者，手指都点麻了
+- ❌ 简历看不过来，只能挑着回复，错过优秀人才
+- ❌ 没有标准，同一个候选人不同 HR 评价完全不一样
+- ❌ 发消息太频繁，被 Boss直聘 检测为机器人，账号直接被封
+- ❌ 求职者问专业问题，回答慢了，人跑了
+- ❌ 一天下来腰酸背痛，处理了 20 个求职者，真正合适的只有 3 个
+
+**有了这个技能之后：**
+- ✅ AI 自动分析简历，5 维度 100 分标准化评分，筛选又快又公平
+- ✅ 针对每个候选人的简历，AI 自动生成个性化回复，不是那种千篇一律的模板
+- ✅ 70 分以上的候选人，自动发送专业面试问题，效率拉满
+- ✅ 内置防检测机制，模拟真人操作，账号安全有保障
+- ✅ 自动生成 Word 报告，每个候选人的评估一目了然
+- ✅ 处理 100 个求职者，轻轻松松
+
+---
+
+## ✨ 核心功能
+
+### 🤖 AI 智能简历分析
+
+不是简单的关键词匹配，而是真正理解简历内容：
+
+| 评分维度 | 满分 | 评估标准 |
+|---------|------|---------|
+| 技能匹配度 | 30分 | 核心技能完全匹配 → 30分 |
+| 工作年限 | 25分 | 3年以上 → 25分 |
+| 学历背景 | 15分 | 硕士及以上 → 15分 |
+| 成就证据 | 15分 | 有量化成果 → 15分 |
+| 稳定性与成长 | 15分 | 3年内≤2次跳槽且职级上升 → 15分 |
+
+**总分 ≥70 分** → 自动发送专业面试问题，进入下一轮
+**总分 50-69 分** → 礼貌回复，继续观察
+**总分 <50 分** → 淘汰，不浪费双方时间
+
+### 🛡️ 防封号机制
+
+Boss直聘 会检测机器人行为？我们模拟真人：
+
+- 鼠标随机移动延迟 1.5-5 秒
+- 点击位置随机偏移 ±3 像素
+- 滚动后随机停顿 1-2 秒
+- 消息间隔随机 2-5 秒
+- 工作 30-60 分钟自动休息 5-10 分钟
+
+### 📊 自动生成报告
+
+- 单个候选人评估报告（Word 格式）
+- 中期汇总报告
+- 最终汇总报告
+
+### 🔒 隐私安全
+
+- ✅ API Key 由你输入，不经过任何第三方
+- ✅ 所有数据保存在本地
+- ✅ 不上传任何求职者信息
+- ✅ 无后门，无追踪
+
+---
+
+## 🚀 快速安装
+
+### 第一步：安装这个 Skill（Claude Code 用户）
+
+#### 方法一：Clone 方式（推荐）
 
 ```bash
 # 1. Clone 这个仓库
 git clone https://github.com/sundaygod1207/boss-assistant-skill.git
 
-# 2. 把 SKILL.md 复制到 Claude Code 的 skills 目录
-# Windows 示例：
+# 2. 复制 SKILL.md 到 Claude Code skills 目录
+# Windows：
 copy SKILL.md %USERPROFILE%\.claude\skills\boss-assistant\
 
-# macOS/Linux 示例：
+# macOS/Linux：
 mkdir -p ~/.claude/skills/boss-assistant/
 cp SKILL.md ~/.claude/skills/boss-assistant/
 ```
 
-### 方法二：手动下载
+#### 方法二：手动下载
 
 1. 点击仓库里的 **SKILL.md** 文件
 2. 点击右上角的 **Raw** 按钮
 3. 复制全部内容
-4. 粘贴到本地新建文件，保存为 `SKILL.md`
+4. 新建文件粘贴保存为 `SKILL.md`
 5. 放入 Claude Code 的 skills 目录
 
-## 什么是这个技能？
+> 💡 安装完这个 Skill 后，在 Claude Code 里提到相关需求，技能会自动触发
 
-这个技能是 **BOSS直聘 HR 自动化助手** 的 Claude Code 集成指南。
+### 第二步：安装 BOSSAssistant 工具
 
-安装后，当你在 Claude Code 里提到以下场景，技能会自动触发并提供帮助：
-
-- "帮我用Boss直聘助手自动聊求职者"
-- "用AI筛选Boss直聘简历"
-- "Boss助手怎么安装？"
-- "HR招聘自动化"
-- "简历评分"
-
-## 需要安装什么？
-
-| 组件 | 说明 |
-|------|------|
-| **这个 Skill**（本仓库） | Claude Code 技能文件，安装后自动触发 |
-| **BOSSAssistant 工具** | Python 程序本体，用于实际自动化操作 |
-
-## BOSSAssistant 工具安装（一次性）
-
-安装完技能后，如果要实际运行自动化程序，还需要安装 Python 工具：
+安装完 Skill 后，如果要实际运行自动化程序，还需安装 Python 工具：
 
 ```powershell
-# Windows PowerShell 管理员模式一键安装：
+# Windows PowerShell 管理员模式运行：
 irm https://raw.githubusercontent.com/sundaygod1207/BOSSAssistant/main/install.ps1 | iex
 ```
 
@@ -60,30 +110,45 @@ irm https://raw.githubusercontent.com/sundaygod1207/BOSSAssistant/main/install.p
 run.bat
 ```
 
-## 支持的 AI 模型
+---
 
-- **MiniMax**（推荐）- https://www.minimax.chat/
-- **DeepSeek** - https://platform.deepseek.com/
+## 🔧 AI 模型支持
 
-## 核心功能
+| AI | 特点 | 获取地址 |
+|----|------|---------|
+| **MiniMax** | 速度快，便宜 | https://www.minimax.chat/ |
+| **DeepSeek** | 效果好 | https://platform.deepseek.com/ |
 
-- 🤖 AI 自动分析简历 + 5维度100分评分
-- 💬 智能生成针对性回复和面试问题
-- 🛡️ 模拟人类行为防封禁
-- 📊 自动生成 Word 报告
-- 🔒 本地数据安全，不上传任何信息
+---
 
-## 适用人群
+## 📋 适用人群
 
-- HR 招聘人员
-- 猎头顾问
-- 需要批量处理 Boss直聘求职者消息的团队
+- HR 招聘专员（每天处理大量简历）
+- 猎头顾问（需要高效筛选候选人）
+- 创业公司老板（一个人干三个人的活）
+- 招聘团队负责人（需要标准化评估流程）
 
-## 二次开发
+---
 
-本技能对应的 Python 工具源码：
+## 🔄 二次开发
+
+想自己修改代码？完全开源：
 https://github.com/sundaygod1207/BOSSAssistant
+
+---
+
+## 📊 效果对比
+
+| 指标 | 传统方式 | 使用本工具 |
+|------|---------|-----------|
+| 日处理简历数 | 20-30 个 | 100+ 个 |
+| 评价标准 | 因人而异 | 统一 5 维度 100 分 |
+| 回复质量 | 模板群发 | 针对简历个性化 |
+| 封号风险 | 高 | 极低（防检测机制） |
+| 报告生成 | 手动整理 | 自动生成 |
+
+---
 
 ## License
 
-MIT License
+MIT License - 可以商用，可以二次开发
